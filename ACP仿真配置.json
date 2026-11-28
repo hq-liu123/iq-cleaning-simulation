@@ -1,0 +1,51 @@
+{
+  "conversion": {
+    "method": "symmetric_acp",
+    "sample_rate_hz": 250000000,
+    "segment_samples": 16384,
+    "window_samples": 4096,
+    "hop_samples": 2048,
+    "positive_cycle_hz": [
+      488281.25,
+      976562.5,
+      1464843.75,
+      1953125,
+      2441406.25,
+      2929687.5,
+      3417968.75,
+      3906250,
+      4394531.25,
+      4882812.5,
+      5371093.75,
+      5859375,
+      6347656.25,
+      6835937.5,
+      7324218.75,
+      7812500
+    ]
+  },
+  "carrier_bands_hz": [
+    {
+      "label": "ordinary",
+      "min_hz": 15125000,
+      "max_hz": 16125000
+    },
+    {
+      "label": "ordinary",
+      "min_hz": 22937500,
+      "max_hz": 23937500
+    },
+    {
+      "label": "high_value",
+      "min_hz": 62000000,
+      "max_hz": 63000000
+    },
+    {
+      "label": "high_value",
+      "min_hz": 77625000,
+      "max_hz": 78625000
+    }
+  ],
+  "noise_tail_fraction": 0.05,
+  "signal_tail_fraction": 0.01
+}
