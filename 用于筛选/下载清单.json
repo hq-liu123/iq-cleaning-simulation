@@ -1,0 +1,233 @@
+[
+  {
+    "name": "mensad-dev-01.zip",
+    "bytes": 200803190,
+    "records": 6,
+    "sha256": "e476f78c2f2dba15e0dbde27dc5620cb31538be13714109fe3797ebdec6ae9ad",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/mensad-dev-01.zip"
+  },
+  {
+    "name": "mensad-dev-02.zip",
+    "bytes": 192402662,
+    "records": 5,
+    "sha256": "7b6a8b131891524a03bd20750ff817cce446a7b1bca68ee48c8bf2eafb30ce0a",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/mensad-dev-02.zip"
+  },
+  {
+    "name": "mensad-dev-03.zip",
+    "bytes": 200803190,
+    "records": 6,
+    "sha256": "0e1a86090b29cfb58a9de79666bafc7408f7590f94868ce5d40828f4500233e9",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/mensad-dev-03.zip"
+  },
+  {
+    "name": "mensad-dev-04.zip",
+    "bytes": 188002662,
+    "records": 5,
+    "sha256": "4585728d7e7d3cade6d0f8feec3e19f3438f25879664434e97c3410fac3a8bea",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/mensad-dev-04.zip"
+  },
+  {
+    "name": "mensad-dev-05.zip",
+    "bytes": 188002662,
+    "records": 5,
+    "sha256": "7d61a50d9a5c7af6979b67a7627a5fc16bdbe2fbf4074021c5fa3c7d2ca2bf50",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/mensad-dev-05.zip"
+  },
+  {
+    "name": "mensad-dev-06.zip",
+    "bytes": 175202662,
+    "records": 5,
+    "sha256": "801d01c8232773e4c6e077e539a85c445bc939e49bbaea9a86bb07a8f7cf4176",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/mensad-dev-06.zip"
+  },
+  {
+    "name": "mensad-dev-07.zip",
+    "bytes": 175202662,
+    "records": 5,
+    "sha256": "c8615a3b40df828fa5e0c27070d8f96b6b1845db645743ff23b1e8a15d075a2a",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/mensad-dev-07.zip"
+  },
+  {
+    "name": "mensad-dev-08.zip",
+    "bytes": 205110038,
+    "records": 331,
+    "sha256": "b9daa5d547f77ab087bc73b233fd8536ea249a7707cc4f902a59b4b46aff715d",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/mensad-dev-08.zip"
+  },
+  {
+    "name": "mensad-dev-09.zip",
+    "bytes": 208013906,
+    "records": 26,
+    "sha256": "651b18f9576903225f50175b0f93207309633398c14136e35e3a6f1a35e0ef66",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/mensad-dev-09.zip"
+  },
+  {
+    "name": "mensad-dev-10.zip",
+    "bytes": 211845362,
+    "records": 10,
+    "sha256": "6294a5d152b3341648a8ecb2a1f75f8bdb83e7c47105bf4a92f605ff7e988925",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/mensad-dev-10.zip"
+  },
+  {
+    "name": "mensad-dev-11.zip",
+    "bytes": 204802692,
+    "records": 5,
+    "sha256": "fff05f377cf87a7e54f7656145d6fb53da6f5a564689bc5f3810ef279ab786c2",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/mensad-dev-11.zip"
+  },
+  {
+    "name": "mensad-dev-12.zip",
+    "bytes": 204802692,
+    "records": 5,
+    "sha256": "a2f669aa49b2c584d6cf66b7ae865c5d5a5a99c1af76a6e7fa4b36c4f6ab071a",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/mensad-dev-12.zip"
+  },
+  {
+    "name": "mensad-dev-13.zip",
+    "bytes": 204802692,
+    "records": 5,
+    "sha256": "5ec099fc08e60782783a33f9f4d008621c003690841dcc410bafd81072297638",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/mensad-dev-13.zip"
+  },
+  {
+    "name": "mensad-dev-14.zip",
+    "bytes": 40960556,
+    "records": 1,
+    "sha256": "21cc48f2cb6ce4e44ff2404cf7b26057befc35f481dc27732f54855cf03942cd",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/mensad-dev-14.zip"
+  },
+  {
+    "name": "mensad-unseen-01.zip",
+    "bytes": 92212566,
+    "records": 96,
+    "sha256": "f06c8229f561561d4490c237369200a99fb909ae60cbfe3d2de708f58e484b0e",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/mensad-unseen-01.zip"
+  },
+  {
+    "name": "java-starlink-train-01.zip",
+    "bytes": 209947936,
+    "records": 41,
+    "sha256": "b22530f12cb4f3bb3932361b7fb782ad999bdfaec8dcb3a9c067d6af7b234026",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/java-starlink-train-01.zip"
+  },
+  {
+    "name": "java-starlink-train-02.zip",
+    "bytes": 209947922,
+    "records": 41,
+    "sha256": "6496f263556481d6213cc11f6dde8bd131efc9a406415e3d40537be92a674093",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/java-starlink-train-02.zip"
+  },
+  {
+    "name": "java-starlink-train-03.zip",
+    "bytes": 209947934,
+    "records": 41,
+    "sha256": "130dcae40e6a619d3ed2d6625e42856f69ef9a77749ebf659046ca4ac260d36e",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/java-starlink-train-03.zip"
+  },
+  {
+    "name": "java-starlink-train-04.zip",
+    "bytes": 209947918,
+    "records": 41,
+    "sha256": "c793d9905a95c0c09bea6b13527e526c05ce94b0acbc9047f589e8dda470e7cc",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/java-starlink-train-04.zip"
+  },
+  {
+    "name": "java-starlink-train-05.zip",
+    "bytes": 209947916,
+    "records": 41,
+    "sha256": "b63fa3b49f6eaa6023267e8a131dc3be0135b8d5a767732af6f4354c722e08a5",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/java-starlink-train-05.zip"
+  },
+  {
+    "name": "java-starlink-train-06.zip",
+    "bytes": 209947922,
+    "records": 41,
+    "sha256": "3098414a198d9d96b9bc7a68b8b8e5c976affdb966a76e11b31ebdbf30c96389",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/java-starlink-train-06.zip"
+  },
+  {
+    "name": "java-starlink-train-07.zip",
+    "bytes": 209947932,
+    "records": 41,
+    "sha256": "e1d66fe4e166cd0d2c6781f5380da721febf34509030ddb332f9049771529d6c",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/java-starlink-train-07.zip"
+  },
+  {
+    "name": "java-starlink-train-08.zip",
+    "bytes": 209947936,
+    "records": 41,
+    "sha256": "0214edf9aab4d2eeb1b7cdcaefd72e5c5a84e770ba3b70a8393e0d4f4dc6ae89",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/java-starlink-train-08.zip"
+  },
+  {
+    "name": "java-starlink-train-09.zip",
+    "bytes": 209947912,
+    "records": 41,
+    "sha256": "ac4585756af20bf72e0a9f3560d456ad2e44383e035ff90f1744454233aa31df",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/java-starlink-train-09.zip"
+  },
+  {
+    "name": "java-starlink-train-10.zip",
+    "bytes": 209947916,
+    "records": 41,
+    "sha256": "99582ed3dd1c9473f5845dead4ae0f7c328ffd6b272a4f40054a72c033d30b33",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/java-starlink-train-10.zip"
+  },
+  {
+    "name": "java-starlink-train-11.zip",
+    "bytes": 209947920,
+    "records": 41,
+    "sha256": "47ea539bcdb681b6090423ad0ccd7f22cfc4fd0e69523844f3577f66b883dc5d",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/java-starlink-train-11.zip"
+  },
+  {
+    "name": "java-starlink-train-12.zip",
+    "bytes": 184344506,
+    "records": 36,
+    "sha256": "162645d87c28cf2d9209f82279209432de3267400e17c0dadd8e8426c27ef896",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/java-starlink-train-12.zip"
+  },
+  {
+    "name": "java-starlink-validation-01.zip",
+    "bytes": 209948338,
+    "records": 41,
+    "sha256": "e48991f07cb22853c2bb3ae6b1dba597184d2a9bbe6d46f588ad18b4e9fa052a",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/java-starlink-validation-01.zip"
+  },
+  {
+    "name": "java-starlink-validation-02.zip",
+    "bytes": 209948326,
+    "records": 41,
+    "sha256": "389efe1958df86668ca51e215f98be81ac60da446e76ac03ccbae22f8101b294",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/java-starlink-validation-02.zip"
+  },
+  {
+    "name": "java-starlink-validation-03.zip",
+    "bytes": 107534512,
+    "records": 21,
+    "sha256": "6e8f6c23522a674bda780b5e4a5ca49cb2248fdcb7d419d6b172ade0b521b7dd",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/java-starlink-validation-03.zip"
+  },
+  {
+    "name": "java-starlink-test-01.zip",
+    "bytes": 209947832,
+    "records": 41,
+    "sha256": "3a9e0d4f8237853a814b5b7468a81ea1a48ebaa14a84fa436ffbd2226357c0fb",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/java-starlink-test-01.zip"
+  },
+  {
+    "name": "java-starlink-test-02.zip",
+    "bytes": 209947850,
+    "records": 41,
+    "sha256": "6101da106f9d16dd5e0b54cf69bee21e46e984fa793a5873d8c8048f5678cd07",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/java-starlink-test-02.zip"
+  },
+  {
+    "name": "java-starlink-test-03.zip",
+    "bytes": 204827156,
+    "records": 40,
+    "sha256": "f762df7821d6dd38c70cafacad2b1a22189196acac99535c4ca0c6dfee00ee70",
+    "url": "https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/screening-civil-iq-20261208/java-starlink-test-03.zip"
+  }
+]
