@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>清洗工作台 · 使用说明</title>
+<style>
+*{box-sizing:border-box}body{background:#f3f6fa;font:15px/1.8 "Microsoft YaHei UI","Microsoft YaHei",Arial,sans-serif;color:#18324a;margin:0 auto;max-width:1040px;padding:32px 22px}h1,h2,h3,p{margin:0}h1{font-size:30px}h2{font-size:21px}h3{font-size:16px;margin:14px 0 5px}p{margin:6px 0 10px}a{color:#165fb6;text-underline-offset:4px}header{margin-bottom:24px}section{background:white;border:1px solid #dce5ee;border-radius:14px;padding:22px 27px;margin-bottom:17px}nav{display:flex;gap:14px;flex-wrap:wrap}b{color:#0c6657}ol,ul{padding-left:1.6em}li{padding:3px 0}code{font:14px/1.6 Consolas,"Microsoft YaHei",sans-serif;color:#194d79;background:#edf4fb;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}small{color:#49738a;letter-spacing:1px}table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}th,td{text-align:left;border-bottom:1px solid #e4ebf2;vertical-align:top;padding:9px}th{background:#edf4fa}details{margin:12px 0 0}summary{color:#175a9e;cursor:pointer}img{max-width:100%;display:block;margin:10px auto 0;border:1px solid #dce4ec;border-radius:8px}aside{padding:12px 16px;border-left:4px solid #158975;color:#19574d;background:#e6f6f2} @media(max-width:680px){section{padding:16px}body{padding:15px}table,td,th{font-size:13px;overflow-wrap:anywhere}}@media print{body{background:white}section{break-inside:avoid}nav,details{display:none}}
+</style>
+<header><small>IQ DATA STUDIO　/　使用说明</small><h1>清洗工作台</h1>
+<p>完整解压 Windows 主包后，打开 <code>三项清洗工作台</code> 目录，双击 <b>启动清洗工作台.exe</b>。程序使用本机浏览器窗口，运算和保存都在这台电脑上完成。</p>
+<p><b>下载说明</b>　主包可直接处理新文件，提供三项联动小样例和文本全量复测。另从 <a href="https://github.com/hq-liu123/iq-cleaning-simulation/releases/tag/iq-studio-v1.0.0">本次发布页</a> 下载所需批次的样本 ZIP，统一解压到同一父目录。各包都带有「三项清洗工作台」这一层目录。每批 IQ 输入包含 8 个独立 ZIP，去重每批 1 个。遇到相同的演示 MAT 可跳过。</p><nav><a href="#try">第一次试用</a><a href="#data">导入实际数据</a><a href="#settings">调整参数</a><a href="#results">找到结果</a><a href="#bench">仿真复测</a><a href="先看这里.html">原实验资料</a></nav></header>
+<section id="try"><h2>第一次试用</h2>
+<ol><li>进入「任务配置」，点击右上角「载入示例」，选择「三项联动」。</li>
+<li>点击「检查输入」，预览采样率、块长、模型适配情况和首条文本字段。每类最多抽查前五份输入。</li>
+<li>点击「开始清洗」。完成后在「结果分析」切换 IQ、文本和信号去重三个页签。点击波形或表格行可看详情。</li>
+<li>要查看已有结果，直接在「任务记录」点击「查看」。也可以打开这份 <a href="清洗工作台/运行结果/20261218_193617_197490/清洗报告.html">联合示例离线报告</a>。</li></ol>
+<aside>联合示例只用 2 份 MAT。50 块中保留 14 块，误留 1 块，误删 1 块，样例准确率 96%。14 块中没有检出重复。如需看到副本，请选择「载入示例」里的「去重对照」。</aside>
+<details><summary>查看软件首页</summary><img src="清洗工作台/验证/软件首页.png" alt="清洗工作台初始界面"></details></section>
+<section id="data"><h2>导入自己的数据</h2>
+<p>页面顶部的三个开关彼此独立。只有 MAT 文件时可以关闭「文本清洗」，只有说明文件时可单独打开「文本清洗」。联合处理时，IQ 清洗结果中的保留块进入去重环节，文本提供辅助说明，不参与信号判决。</p>
+<ul><li><b>IQ 数据</b>　选择一份或多份 MAT，也可指定目录。支持传统 MAT 和部分 v7.3 顶层数值数组。波形使用一维复数 <code>iq</code> 或 <code>IQ</code>，也支持等长的实数 <code>I</code> 和 <code>Q</code>。</li>
+<li><b>采样信息</b>　支持 <code>fs</code>、<code>Fs</code>、<code>fs_hz</code> 或 <code>sample_rate_hz</code>。块长读取 <code>blockSamples</code> 或 <code>frame_samples</code>。没有这些字段时，请按实际采集参数补充。每块至少 1,024 点才可做 IQ 判决。软件遇到无法整分的文件会报告错误。</li>
+<li><b>标签</b>　可用 <code>labels</code> 或 <code>frame_labels</code>。默认 0 表示噪声，1 或 2 表示含信号。二值定义相反时可勾选反转。标签只用于核验。没有有效真值、改变已知原块长或关闭标签核验时，对应记录不计入准确率。</li>
+<li><b>文本</b>　支持 TXT、MD、LOG、CSV、TSV、JSON、JSONL，也可直接粘贴。自由文本建议一份文件一段。文本与 MAT 仅在文件名唯一匹配时关联，关联到文件的备注不一定适用于每个块。</li>
+<li><b>批量处理</b>　选具体的数据目录，避免将输入、历史输出和报告放在一起。可设置包含子目录、跳过异常文件及输出位置。跳过的文件请在运行提示或日志里核对。</li></ul>
+<details><summary>查看输入检查示例</summary><img src="清洗工作台/验证/输入检查.png" alt="输入格式检查"></details></section>
+<section id="settings"><h2>如何调参</h2><table>
+<tr><th style="width:20%">要调整的内容</th><th>操作与影响</th></tr>
+<tr><td>IQ 模型</td><td>默认自动适配。V2.0 只对训练覆盖的采样率与块长组合启用。选择「仅使用 V2.0」时，遇到未覆盖组合会提示；自动模式则采用 V1.0。不同采集配置建议分开处理。</td></tr>
+<tr><td>门限偏移量</td><td>默认 0。得分大于动态门限加上偏移量时保留。调低可减少误删，也可能多留噪声。调高则相反。偏移量不以 dB 为单位。在波形上方点「试调门限」查看变化，再点「带入新任务」重新运行。</td></tr>
+<tr><td>文本字段</td><td>默认自动分段、提取全部已识别字段。可指定输出、必填字段，按行分段或忽略特定行。「仅导出无提示记录」会减少输出，请一并检查需核对清单。存在提示不等于提取错误。</td></tr>
+<tr><td>去重方式</td><td>精确去重只合并采样率、长度和采样值一致的块。增强去重也比较增益、相位、量化和小幅时移等变化。独立接收的相似信号可能有研究价值，建议先用精确模式。</td></tr>
+<tr><td>候选和对齐</td><td>降低候选分数或增大最多候选数会检查更多样本，耗时也可能增加。最大错位点数控制对齐搜索范围。小于最少点数的块只做精确去重。</td></tr>
+<tr><td>相似判定</td><td>提高最低相关、最低分段相关或弱变化相关，会使相似归并更严格。调低局部残差占比有助于保留少量采样点被单独改写的块。首次实验建议沿用默认值。</td></tr></table>
+<p>「参数方案」可以导入、导出 JSON。任务记录里的「复用」还会恢复原输入位置。建议一次只改一个参数，运行后在结果页点「任务对比」，先确认输入一致，再比较误删、误留和重复检出率。</p>
+<details><summary>查看门限试算和任务对比</summary><img src="清洗工作台/验证/门限试算.png" alt="试算不同门限"><img src="清洗工作台/验证/任务对比.png" alt="对比任务"></details></section>
+<section id="results"><h2>找到结果</h2>
+<p>结果页右上角的「结果目录」打开当前任务文件夹。默认路径在 <code>清洗工作台\运行结果</code>，每次按时间单独保存。原文件保留，输出的 IQ 块互不拼接。选择「打开报告」可离线查看，报告右上角可打印或另存 PDF。</p>
+<ul><li><b>01_IQ清洗</b>　逐块判决、保留块索引、误判明细。勾选导出时，另存每个保留块的 MAT。可单独选择是否保存剔除块。</li>
+<li><b>02_文本清洗</b>　关键信息.csv 和关键信息.jsonl 用于后续分析，需核对.csv 用于人工检查。若可关联，还会有文本与IQ关联.csv。</li>
+<li><b>03_冗余清洗</b>　重复映射.csv 记录副本与保留块的对应关系。勾选导出时，去重后的最终波形在「唯一IQ」中。仅运行去重时要选择待去重的数据，避免把原始文件与清洗结果一起导入。</li></ul>
+<aside>联合任务交给下一步筛选时，优先使用「03_冗余清洗」内的唯一块清单和唯一 IQ。软件只判断含信号或纯噪声，未验证每一块是否为高价值信号。对外分享前请检查报告、路径、参数和备注原文。</aside></section>
+<section id="bench"><h2>仿真复测与统计口径</h2><p>在左侧「仿真复测」中选一个固定样本集。IQ 和去重支持单批或全量运行。复测默认只保存统计和索引，IQ 需要波形时可勾选导出。去重基准直接使用三批数组，不额外导出 6 万个 MAT。</p>
+<table><tr><th>默认配置的存档报告</th><th>规模</th><th>对应指标</th></tr>
+<tr><td><a href="清洗工作台/运行结果/20261218_193459_414865/清洗报告.html">IQ 第四轮</a></td><td>3,000 块</td><td>逐块判决准确率 99.60%，误删 4 块，误留 8 块</td></tr>
+<tr><td><a href="清洗工作台/运行结果/20261218_193546_797916/清洗报告.html">文本 V4.2</a></td><td>50,000 条</td><td>整条准确率 97.50%，字段 F1 为 99.73%</td></tr>
+<tr><td><a href="清洗工作台/运行结果/20261218_193607_106020/清洗报告.html">增强去重</a></td><td>60,000 块</td><td>判决准确率 98.18%，重复检出率 95.46%</td></tr></table>
+<p>三项实验的数据和判分标准不同。用同一批数据调整参数后，不宜将改善幅度直接用于预测陌生数据的准确率。</p></section>
+<section><h2>启动与退出</h2><p>启动器、自带运行环境和三个编号目录需保持相对位置。启动器使用本机 Edge 或 Chrome 显示窗口，无需手工运行 Python。若启动失败，请双击 <code>清洗工作台\备用启动.cmd</code> 查看提示。</p><p>左侧「退出工作台」可停止服务。直接关窗口时，正在进行的任务会继续。空闲且没有页面连接约 10 分钟后服务自动停止。已保存的任务可在下次打开时查看。</p></section></html>

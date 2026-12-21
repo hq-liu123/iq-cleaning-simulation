@@ -1,0 +1,5 @@
+# Windows x64 / Python 3.12
+numpy==2.5.5
+scipy==1.18.1
+torch==2.15.0
+h5py==3.16.0

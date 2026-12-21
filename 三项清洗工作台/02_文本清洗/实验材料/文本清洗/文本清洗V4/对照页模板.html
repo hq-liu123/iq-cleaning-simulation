@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>IQ 文本清洗 · 原文对照</title>
+<style>
+:root{color-scheme:light;--ink:#172d3c;--muted:#536977;--teal:#08685e;--line:#d9e3e6;--paper:#fff;--pale:#e2f3ee}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#f3f6f7;font:15px/1.6 "Microsoft YaHei UI","PingFang SC",sans-serif}
+main{max-width:1520px;margin:auto;padding:28px 34px}
+header,.head,.bar,footer,.nav{display:flex;align-items:center;gap:12px;justify-content:space-between}
+header{padding-bottom:19px}h1,h2,p{margin:0}h1{font-size:26px;letter-spacing:.025em}h2{font-size:16px}
+header p,small,footer,.dim{color:var(--muted);font-size:13px}
+a{color:var(--teal);font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.bar{align-items:stretch;flex-wrap:wrap;margin-bottom:16px}
+input,select,button{font:inherit;color:inherit;background:var(--paper);padding:9px 13px;border:1px solid #cbd8dd;border-radius:7px;min-width:0}
+input{flex:1 1 240px}select{max-width:300px;flex:0 1 auto}button,select{cursor:pointer}
+button:hover:not(:disabled){background:var(--pale)}button:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:3px solid #359c9b;outline-offset:2px}
+.shell{display:grid;grid-template-columns:minmax(240px,29%) minmax(0,1fr);height:calc(100vh - 229px);min-height:520px;background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+aside{border-right:1px solid var(--line);display:flex;flex-direction:column;min-height:0;overflow:hidden}
+.head{padding:14px 18px;border-bottom:1px solid var(--line);background:#f9fbfb}
+#list{flex:1;overflow:auto;scrollbar-width:thin}
+.item{border:0;border-bottom:1px solid #e7edef;border-radius:0;text-align:left;width:100%;display:block;padding:12px 16px;line-height:1.7;background:white}
+.item strong,.item small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.item[aria-current=true]{background:var(--pale);box-shadow:inset 4px 0 var(--teal);color:#074f48}
+.flag{display:inline-block;font-size:12px;color:#8a4719;background:#fff1d8;padding:1px 7px;border-radius:4px;margin-right:6px}
+.nav{padding:9px 14px;border-top:1px solid var(--line)}.nav button{padding:4px 10px;font-size:13px}
+article{overflow:auto;padding:22px 24px}#from{overflow-wrap:anywhere;margin:3px 0 18px}
+#name{font-size:20px;overflow-wrap:anywhere}#notice{background:#fff6e7;border-left:3px solid #b6710a;padding:10px 14px;margin:14px 0;color:#794309}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:20px}
+pre{margin:10px 0 0;background:#f4f7f9;color:#344b5b;border-radius:7px;padding:16px;font:14px/1.8 Consolas,"Microsoft YaHei",monospace;white-space:pre-wrap;overflow-wrap:anywhere;max-height:52vh;overflow:auto}
+dl{margin:10px 0 0;border-top:2px solid var(--teal)}
+.pair{display:grid;grid-template-columns:minmax(98px,38%) minmax(0,1fr);gap:8px;border-bottom:1px solid var(--line);padding:9px 2px}
+dt{font-size:14px;color:var(--muted)}dd{margin:0;overflow-wrap:anywhere;font-weight:600}
+#fields dd{color:var(--teal)}details{margin-top:20px;color:var(--muted);font-size:13px}summary{cursor:pointer}
+.empty{padding:26px}.empty p{margin-bottom:14px}
+footer{flex-wrap:wrap;padding:14px 0}
+[hidden]{display:none!important}
+@media(max-width:1050px){main{padding:22px}.cols{grid-template-columns:1fr}pre{max-height:220px}.shell{height:68vh}.bar select{max-width:220px}}
+@media(max-width:730px){main{padding:16px}.shell{display:block;height:auto}.bar>*{flex:1 1 140px;max-width:100%}header{align-items:flex-start;flex-wrap:wrap}aside{height:268px;border-right:none;border-bottom:1px solid var(--line)}article{padding:18px}h1{font-size:22px}}
+</style></head>
+<body><main>
+<header><div><h1>IQ 文本清洗 V4.2</h1><p id="summary"></p></div>
+<div><a href="关键信息.csv" download>下载表格</a>　<a href="关键信息.jsonl" download>下载 JSONL</a></div></header>
+<div class="bar">
+<input id="query" type="search" aria-label="搜索原文与字段" placeholder="搜索文件名、标签、设备或原文">
+<select id="source" aria-label="按来源过滤"><option value="">所有来源</option></select>
+<select id="kind" aria-label="按标注过滤"><option value="">所有标注</option></select>
+<select id="mode" aria-label="按状态过滤"><option value="all">所有记录</option><option value="flag">有提示</option><option value="empty">未提取</option></select>
+<button id="reset">重置</button>
+</div>
+<div class="shell"><aside><div class="head"><h2>文本记录</h2><small id="count" aria-live="polite"></small></div>
+<div id="list"></div><div class="nav"><button id="prev">上一页</button><small id="page"></small><button id="next">下一页</button></div></aside>
+<article id="detail">
+<h2 id="name"></h2><p id="from" class="dim"></p><div id="notice"></div>
+<div class="cols">
+<section><h2>原文</h2><pre id="raw"></pre></section>
+<section><h2>提取结果</h2><dl id="fields"></dl></section>
+</div>
+<details id="explain"><summary>查看字段对应的原文</summary><dl id="evidence"></dl></details>
+</article>
+<div class="empty" id="empty" hidden><p>没有符合条件的记录。</p><button id="clear">清除筛选</button></div>
+</div>
+<footer><span>标注来自输入文本。预测标签、处置结果单列。缺失项留空。</span><span>频率统一为 Hz，时长统一为 ms。</span></footer>
+</main>
+<script type="application/json" id="data">__RECORDS__</script>
+<script>
+const el=id=>document.getElementById(id);
+const rows=JSON.parse(el("data").textContent);
+const hasValue=r=>Object.values(r.字段).some(v=>v!==null);
+const leaf=s=>String(s).split(/[\\/]/).pop();
+const kind=r=>r.字段.标注??"未标注";
+const sources=[...new Set(rows.map(r=>r.来源))];
+const labels=[...new Set(rows.map(kind))];
+const flagged=rows.filter(r=>r.问题.length).length;
+const searchText=rows.map(r=>[r.来源,r.原文,JSON.stringify(r.字段),...r.问题].join(" ").toLowerCase());
+el("summary").textContent=sources.length+" 份来源  ·  "+rows.length+" 条输入  ·  "+rows.filter(hasValue).length+" 条已提取  ·  "+flagged+" 条有提示";
+for(const src of sources){
+  const label=sources.filter(s=>leaf(s)===leaf(src)).length>1?src.split("/").slice(-3).join(" / "):leaf(src);
+  el("source").add(new Option(label,src));
+}
+for(const v of labels)el("kind").add(new Option(String(v),String(v)));
+const pageSize=40;
+let matched=[],page=0;
+function title(r){
+  const f=r.字段;
+  const id=f.片段?"片段 "+f.片段:f.帧号!=null?"第 "+f.帧号+" 帧":f.块号!=null?"第 "+f.块号+" 块":"";
+  return [f.IQ文件?leaf(f.IQ文件):"",id,f.波形||"",f.标注||f.处置||""].filter(Boolean).join(" · ")||leaf(r.来源)+" · "+r.位置;
+}
+function pairs(id,obj){
+  const box=el(id);
+  box.replaceChildren();
+  for(const [key,v] of Object.entries(obj)){
+    const pair=document.createElement("div");
+    pair.className="pair";
+    const dt=document.createElement("dt"),dd=document.createElement("dd");
+    dt.textContent=key;
+    dd.textContent=Array.isArray(v)?v.join(" ｜ "):v??"留空";
+    pair.append(dt,dd);box.append(pair);
+  }
+  if(!box.childElementCount)box.textContent="未匹配到可提取字段，已保留原文。";
+}
+function selectRecord(r,button){
+  el("list").querySelector('[aria-current="true"]')?.removeAttribute("aria-current");
+  button.setAttribute("aria-current","true");
+  el("name").textContent=title(r);
+  el("from").textContent=r.来源+"　"+r.位置;
+  el("notice").hidden=!r.问题.length;
+  el("notice").textContent=r.问题.join(" · ");
+  el("raw").textContent=r.原文;
+  el("raw").scrollTop=0;
+  pairs("fields",r.字段); pairs("evidence",r.依据);
+  el("explain").hidden=!Object.keys(r.依据).length;
+  el("detail").scrollTop=0;
+}
+function render(){
+  const list=el("list");
+  list.replaceChildren();
+  const n=matched.length;
+  el("count").textContent=n+" 条";
+  el("detail").hidden=!n;el("empty").hidden=!!n;
+  el("page").textContent=(n?page+1:0)+" / "+Math.ceil(n/pageSize);
+  el("prev").disabled=!page; el("next").disabled=(page+1)*pageSize>=n;
+  for(const r of matched.slice(page*pageSize,(page+1)*pageSize)){
+    const b=document.createElement("button");b.className="item";
+    const name=document.createElement("strong");
+    if(r.问题.length){const flag=document.createElement("span");flag.className="flag";flag.textContent="提示";name.append(flag);}
+    name.append(document.createTextNode(title(r)));
+    const info=document.createElement("small");
+    info.textContent=leaf(r.来源)+" · "+r.位置;
+    b.title=title(r);b.append(name,info);b.onclick=()=>selectRecord(r,b);
+    list.append(b);
+  }
+  list.scrollTop=0;
+  if(n)selectRecord(matched[page*pageSize],list.firstChild);
+}
+function search(){
+  const q=el("query").value.trim().toLowerCase(),src=el("source").value,label=el("kind").value,mode=el("mode").value;
+  matched=rows.filter((r,i)=>(!src||src===r.来源)&&(!label||String(kind(r))===label)&&
+      (mode==="all"||(mode==="flag"?r.问题.length:!hasValue(r)))&&searchText[i].includes(q));
+  page=0;render();
+}
+el("query").oninput=search;
+for(const k of ["source","kind","mode"])el(k).onchange=search;
+el("prev").onclick=()=>{page--;render();};
+el("next").onclick=()=>{page++;render();};
+el("clear").onclick=el("reset").onclick=()=>{
+  el("query").value="";for(const k of ["source","kind","mode"])el(k).selectedIndex=0;search();
+};
+search();
+</script></body></html>

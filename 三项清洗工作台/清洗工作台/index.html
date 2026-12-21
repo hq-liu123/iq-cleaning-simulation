@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="session" content="SESSION_TOKEN"><link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css"><title>清洗工作台 · IQ 数据与文本</title><script defer src="/app.js"></script></head>
+<body>
+<aside id="sidebar">
+<div class="brand"><img src="/mark.svg" width="36"><div>清洗工作台<small>IQ DATA STUDIO</small></div></div>
+<div class="group">工作区</div>
+<nav>
+<button data-act="setup" data-icon="sliders">任务配置</button>
+<button data-act="result" data-icon="chart">结果分析</button>
+<button data-act="history" data-icon="clock">任务记录</button>
+</nav>
+<div class="group">实验室</div>
+<nav><button data-act="bench" data-icon="flask">仿真复测</button><button data-act="manual" data-icon="book">原实验资料</button></nav>
+<div class="spacer"></div><div id="sys"></div>
+<nav><button data-act="help" data-icon="help">使用说明</button><button data-act="quit" data-icon="exit">退出工作台</button></nav>
+</aside>
+<div id="workspace">
+<header><div id="crumb">清洗工作台</div><div class="right"><button data-act="openStore" data-icon="folder" class="quiet">结果目录</button><span class="local"><i></i>本机运行</span></div></header>
+<main id="main"><div class="card">正在连接本地工作台…</div></main><div id="bottom"></div>
+</div><dialog id="modal"><div id="inside"></div></dialog><div id="toast" role="status"></div>
+</body></html>

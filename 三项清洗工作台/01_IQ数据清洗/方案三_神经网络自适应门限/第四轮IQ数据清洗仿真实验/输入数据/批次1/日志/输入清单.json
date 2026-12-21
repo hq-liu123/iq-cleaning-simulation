@@ -1,0 +1,362 @@
+[
+  {
+    "id": "F01",
+    "code": "link4a",
+    "rep": 1,
+    "seed": 941215000,
+    "db": -16,
+    "src": "原始IQ/link4a/batch-20261215-165910-482-b3eefbf6/link4a_sweep_snrm16_00_seed941215000.mat",
+    "hash": "aedff16c507032ba1fbccbd4494a61b05c2c29bd78835f6fe23e34fb4dc98f95"
+  },
+  {
+    "id": "F02",
+    "code": "link4a",
+    "rep": 1,
+    "seed": 941215000,
+    "db": -8,
+    "src": "原始IQ/link4a/batch-20261215-165910-482-b3eefbf6/link4a_sweep_snrm8_00_seed941215000.mat",
+    "hash": "205b443f8c85d35921f51c32b2851e49ae0174c563afdd6b84733c63c6404540"
+  },
+  {
+    "id": "F03",
+    "code": "link4a",
+    "rep": 1,
+    "seed": 941215000,
+    "db": 0,
+    "src": "原始IQ/link4a/batch-20261215-165910-482-b3eefbf6/link4a_sweep_snr0_00_seed941215000.mat",
+    "hash": "b32be729580b809cf6e32a8166850dad3d59bf05688a3eebb7f3ba5d6206eb64"
+  },
+  {
+    "id": "F04",
+    "code": "link4a",
+    "rep": 1,
+    "seed": 941215000,
+    "db": 8,
+    "src": "原始IQ/link4a/batch-20261215-165910-482-b3eefbf6/link4a_sweep_snrp8_00_seed941215000.mat",
+    "hash": "5cb499110d5e0bff3200276356fa8360269fe4a3230896472159ec07ecfa95cb"
+  },
+  {
+    "id": "F05",
+    "code": "link4a",
+    "rep": 2,
+    "seed": 941215001,
+    "db": -16,
+    "src": "原始IQ/link4a/batch-20261215-165910-524-b0577126/link4a_sweep_snrm16_00_seed941215001.mat",
+    "hash": "0bc4ad2a324129698d2f456ccb51dc5f9323cb16af618018e95472724e937a02"
+  },
+  {
+    "id": "F06",
+    "code": "link4a",
+    "rep": 2,
+    "seed": 941215001,
+    "db": -8,
+    "src": "原始IQ/link4a/batch-20261215-165910-524-b0577126/link4a_sweep_snrm8_00_seed941215001.mat",
+    "hash": "b4a20d2d5ff32cf43a39cbc0b72824149e9a61a42459c960432f80b445262f2e"
+  },
+  {
+    "id": "F07",
+    "code": "link4a",
+    "rep": 2,
+    "seed": 941215001,
+    "db": 0,
+    "src": "原始IQ/link4a/batch-20261215-165910-524-b0577126/link4a_sweep_snr0_00_seed941215001.mat",
+    "hash": "39ba0893c8d4bea8f207bd16049a9764445a2cb3bda44225ab2a56e9ea63c623"
+  },
+  {
+    "id": "F08",
+    "code": "link4a",
+    "rep": 2,
+    "seed": 941215001,
+    "db": 8,
+    "src": "原始IQ/link4a/batch-20261215-165910-524-b0577126/link4a_sweep_snrp8_00_seed941215001.mat",
+    "hash": "cb6b9c237bf1ec244ac494e8bbb701e53197e6de58d60af8ce649f46f8e1839d"
+  },
+  {
+    "id": "F09",
+    "code": "link11",
+    "rep": 1,
+    "seed": 941215100,
+    "db": -16,
+    "src": "原始IQ/link11/batch-20261215-165910-602-df4ac9ac/link11_sweep_snrm16_00_seed941215100.mat",
+    "hash": "a0776bcdc5ba9d303ae4726ce7a539bd6667ab1ff957e39cef15186632268717"
+  },
+  {
+    "id": "F10",
+    "code": "link11",
+    "rep": 1,
+    "seed": 941215100,
+    "db": -8,
+    "src": "原始IQ/link11/batch-20261215-165910-602-df4ac9ac/link11_sweep_snrm8_00_seed941215100.mat",
+    "hash": "0bd1e5ea15b165f9de6ca3b3ff4a13566554ad5e6bb416c2f69556aa67245349"
+  },
+  {
+    "id": "F11",
+    "code": "link11",
+    "rep": 1,
+    "seed": 941215100,
+    "db": 0,
+    "src": "原始IQ/link11/batch-20261215-165910-602-df4ac9ac/link11_sweep_snr0_00_seed941215100.mat",
+    "hash": "b4a7e68687ab2a56a235b62070b03240a67af1b19661536a15d4b051685de540"
+  },
+  {
+    "id": "F12",
+    "code": "link11",
+    "rep": 1,
+    "seed": 941215100,
+    "db": 8,
+    "src": "原始IQ/link11/batch-20261215-165910-602-df4ac9ac/link11_sweep_snrp8_00_seed941215100.mat",
+    "hash": "da6b038048a018a5f15174fbc7a2b769bb0670b99982e671250db29a00e9afdb"
+  },
+  {
+    "id": "F13",
+    "code": "link11",
+    "rep": 2,
+    "seed": 941215101,
+    "db": -16,
+    "src": "原始IQ/link11/batch-20261215-165910-661-0047b156/link11_sweep_snrm16_00_seed941215101.mat",
+    "hash": "a4a81b8181823e12df1b65c1c015996e89a3e0265ae6df569688dca4f100a441"
+  },
+  {
+    "id": "F14",
+    "code": "link11",
+    "rep": 2,
+    "seed": 941215101,
+    "db": -8,
+    "src": "原始IQ/link11/batch-20261215-165910-661-0047b156/link11_sweep_snrm8_00_seed941215101.mat",
+    "hash": "49c1900496000a841b56ab48c39927113617e6b7db71042f5fd48ced03a831ac"
+  },
+  {
+    "id": "F15",
+    "code": "link11",
+    "rep": 2,
+    "seed": 941215101,
+    "db": 0,
+    "src": "原始IQ/link11/batch-20261215-165910-661-0047b156/link11_sweep_snr0_00_seed941215101.mat",
+    "hash": "834d7f32be7c6e247fe1bdaef58e6c394fb412f4e1c81023833b521afe36d4c5"
+  },
+  {
+    "id": "F16",
+    "code": "link11",
+    "rep": 2,
+    "seed": 941215101,
+    "db": 8,
+    "src": "原始IQ/link11/batch-20261215-165910-661-0047b156/link11_sweep_snrp8_00_seed941215101.mat",
+    "hash": "83e6b03f9bf78bc7edf177765cf620c3f5e344fdcfd2b7b1ba847cc2d9d1cfcd"
+  },
+  {
+    "id": "F17",
+    "code": "link16",
+    "rep": 1,
+    "seed": 941215200,
+    "db": -16,
+    "src": "原始IQ/link16/batch-20261215-165910-746-929df93f/link16_sweep_snrm16_00_seed941215200.mat",
+    "hash": "6219e51697b07b88b22d44a57469b4565bcdb7bb86c781b3a663c2dc6905880e"
+  },
+  {
+    "id": "F18",
+    "code": "link16",
+    "rep": 1,
+    "seed": 941215200,
+    "db": -8,
+    "src": "原始IQ/link16/batch-20261215-165910-746-929df93f/link16_sweep_snrm8_00_seed941215200.mat",
+    "hash": "5dedacbeaf6480bc669d6e36c8e2e799f6c8ac0167a4a4a17935fdf95dedac97"
+  },
+  {
+    "id": "F19",
+    "code": "link16",
+    "rep": 1,
+    "seed": 941215200,
+    "db": 0,
+    "src": "原始IQ/link16/batch-20261215-165910-746-929df93f/link16_sweep_snr0_00_seed941215200.mat",
+    "hash": "2df82e6acf81538d1c7010151712ba4272c62d2225e5aefde4e7a3e7678793c9"
+  },
+  {
+    "id": "F20",
+    "code": "link16",
+    "rep": 1,
+    "seed": 941215200,
+    "db": 8,
+    "src": "原始IQ/link16/batch-20261215-165910-746-929df93f/link16_sweep_snrp8_00_seed941215200.mat",
+    "hash": "53a786e1323a585e9d9a2a87caca9ec2256d0414ef29d8fb2f348909ff3ccd07"
+  },
+  {
+    "id": "F21",
+    "code": "link16",
+    "rep": 2,
+    "seed": 941215201,
+    "db": -16,
+    "src": "原始IQ/link16/batch-20261215-165912-396-c5261ea6/link16_sweep_snrm16_00_seed941215201.mat",
+    "hash": "fbb4ea0c6ab7b071b66af005232a5b6d1b4f7c7667fd734061a8c99797792ac2"
+  },
+  {
+    "id": "F22",
+    "code": "link16",
+    "rep": 2,
+    "seed": 941215201,
+    "db": -8,
+    "src": "原始IQ/link16/batch-20261215-165912-396-c5261ea6/link16_sweep_snrm8_00_seed941215201.mat",
+    "hash": "31f19f6aa40a510768c4554c6a54f4691822a5e37c018201d751de2f7c38ee1d"
+  },
+  {
+    "id": "F23",
+    "code": "link16",
+    "rep": 2,
+    "seed": 941215201,
+    "db": 0,
+    "src": "原始IQ/link16/batch-20261215-165912-396-c5261ea6/link16_sweep_snr0_00_seed941215201.mat",
+    "hash": "3e357d3cc2d5c069c320326186be4062d1c899ba8f97bbcab6cc9172f4e42b0b"
+  },
+  {
+    "id": "F24",
+    "code": "link16",
+    "rep": 2,
+    "seed": 941215201,
+    "db": 8,
+    "src": "原始IQ/link16/batch-20261215-165912-396-c5261ea6/link16_sweep_snrp8_00_seed941215201.mat",
+    "hash": "95e75b1f7e09df4abcfd8995e27c984a9b371228d6ec8ab79359707c81fb2fa2"
+  },
+  {
+    "id": "F25",
+    "code": "link22",
+    "rep": 1,
+    "seed": 941215300,
+    "db": -16,
+    "src": "原始IQ/link22/batch-20261215-165914-079-186a581c/link22_sweep_snrm16_00_seed941215300.mat",
+    "hash": "91a5877825887ea53318e0e2ed1f040fc148d019456543e1f09f91c3246ae1c8"
+  },
+  {
+    "id": "F26",
+    "code": "link22",
+    "rep": 1,
+    "seed": 941215300,
+    "db": -8,
+    "src": "原始IQ/link22/batch-20261215-165914-079-186a581c/link22_sweep_snrm8_00_seed941215300.mat",
+    "hash": "f24bfaa6f2b5d4e4d34aedefb63de7a87c8dcaaa12c6d37e948d9ca52cdff8ee"
+  },
+  {
+    "id": "F27",
+    "code": "link22",
+    "rep": 1,
+    "seed": 941215300,
+    "db": 0,
+    "src": "原始IQ/link22/batch-20261215-165914-079-186a581c/link22_sweep_snr0_00_seed941215300.mat",
+    "hash": "890714d246109531997a52c69919c52825055e65091c37abff6afbd6729d0d1d"
+  },
+  {
+    "id": "F28",
+    "code": "link22",
+    "rep": 1,
+    "seed": 941215300,
+    "db": 8,
+    "src": "原始IQ/link22/batch-20261215-165914-079-186a581c/link22_sweep_snrp8_00_seed941215300.mat",
+    "hash": "985e15496c3d14202660c68723900e51dc3d34dbac2bff9d6bcdf5215eb908c9"
+  },
+  {
+    "id": "F29",
+    "code": "link22",
+    "rep": 2,
+    "seed": 941215301,
+    "db": -16,
+    "src": "原始IQ/link22/batch-20261215-165914-141-ab571ad5/link22_sweep_snrm16_00_seed941215301.mat",
+    "hash": "49b61eeacc64499916668c51d21fde3feba733c290e7f446d8bec8b2a1c9be03"
+  },
+  {
+    "id": "F30",
+    "code": "link22",
+    "rep": 2,
+    "seed": 941215301,
+    "db": -8,
+    "src": "原始IQ/link22/batch-20261215-165914-141-ab571ad5/link22_sweep_snrm8_00_seed941215301.mat",
+    "hash": "adbb4a7a32d5b8953342f38b31195587e16fee4c1dc2f5943644630adc524049"
+  },
+  {
+    "id": "F31",
+    "code": "link22",
+    "rep": 2,
+    "seed": 941215301,
+    "db": 0,
+    "src": "原始IQ/link22/batch-20261215-165914-141-ab571ad5/link22_sweep_snr0_00_seed941215301.mat",
+    "hash": "ae58738a1c07445235e1f8fc3a6244f7400c0606d6af7438339dd5b86c2bca68"
+  },
+  {
+    "id": "F32",
+    "code": "link22",
+    "rep": 2,
+    "seed": 941215301,
+    "db": 8,
+    "src": "原始IQ/link22/batch-20261215-165914-141-ab571ad5/link22_sweep_snrp8_00_seed941215301.mat",
+    "hash": "570da1c5936c4d6358252af833682e8a64122a0a6f7f620008164b6864a8bf7a"
+  },
+  {
+    "id": "F33",
+    "code": "starlink",
+    "rep": 1,
+    "seed": 941215400,
+    "db": -16,
+    "src": "原始IQ/starlink/batch-20261215-165914-218-2e92c8d2/starlink_sweep_snrm16_00_seed941215400.mat",
+    "hash": "e05e3410e87eb4e8a0041c8b8c87cffea8e41a56c55053b4cd8aff425e314b26"
+  },
+  {
+    "id": "F34",
+    "code": "starlink",
+    "rep": 1,
+    "seed": 941215400,
+    "db": -8,
+    "src": "原始IQ/starlink/batch-20261215-165914-218-2e92c8d2/starlink_sweep_snrm8_00_seed941215400.mat",
+    "hash": "ffd01bac62ae0bdc84ee405fd03a3b1d27a088dae316430dc67a99f7098f8950"
+  },
+  {
+    "id": "F35",
+    "code": "starlink",
+    "rep": 1,
+    "seed": 941215400,
+    "db": 0,
+    "src": "原始IQ/starlink/batch-20261215-165914-218-2e92c8d2/starlink_sweep_snr0_00_seed941215400.mat",
+    "hash": "94e5e96c923699c5f5508d18010d8369683323495e6f45542b4437554fe37c38"
+  },
+  {
+    "id": "F36",
+    "code": "starlink",
+    "rep": 1,
+    "seed": 941215400,
+    "db": 8,
+    "src": "原始IQ/starlink/batch-20261215-165914-218-2e92c8d2/starlink_sweep_snrp8_00_seed941215400.mat",
+    "hash": "628a6920be8d2e75c97288f07fee26ed910da045c95cb23233ad38e59de8a7a1"
+  },
+  {
+    "id": "F37",
+    "code": "starlink",
+    "rep": 2,
+    "seed": 941215401,
+    "db": -16,
+    "src": "原始IQ/starlink/batch-20261215-165917-861-b046e4e4/starlink_sweep_snrm16_00_seed941215401.mat",
+    "hash": "0ba085ad77d381965eaf7071e0ea647de171e5546d66620e46d6b59c53411c40"
+  },
+  {
+    "id": "F38",
+    "code": "starlink",
+    "rep": 2,
+    "seed": 941215401,
+    "db": -8,
+    "src": "原始IQ/starlink/batch-20261215-165917-861-b046e4e4/starlink_sweep_snrm8_00_seed941215401.mat",
+    "hash": "ce0a0121ef6e223f2d52b3c7798e8b89a095a5df0e24bca2c29817471ba8a0e7"
+  },
+  {
+    "id": "F39",
+    "code": "starlink",
+    "rep": 2,
+    "seed": 941215401,
+    "db": 0,
+    "src": "原始IQ/starlink/batch-20261215-165917-861-b046e4e4/starlink_sweep_snr0_00_seed941215401.mat",
+    "hash": "0b3b7ae1a5411c04e0423ebf830ba7e76404c6dc2ff322d190c90d3edce2d23c"
+  },
+  {
+    "id": "F40",
+    "code": "starlink",
+    "rep": 2,
+    "seed": 941215401,
+    "db": 8,
+    "src": "原始IQ/starlink/batch-20261215-165917-861-b046e4e4/starlink_sweep_snrp8_00_seed941215401.mat",
+    "hash": "503d82e7e3197581f029ec30b934f5a4ff99a65e0ee606acb4a4764f0b72f946"
+  }
+]

@@ -1,0 +1,266 @@
+[
+  {
+    "name": "iq-r4-b1-01.zip",
+    "size": 204591524,
+    "sha256": "5e3cd536faeabf9d493431c3d2a78699713e38e04eede5e32a5d124f273b2d4a",
+    "entries": 16,
+    "group": "第四轮输入 · 第 1 批",
+    "note": "16 个 MAT 文件"
+  },
+  {
+    "name": "iq-r4-b1-02.zip",
+    "size": 196932644,
+    "sha256": "dd365f10035957ebce2383b45de9c7b55113847ca258a411e13935635bf51016",
+    "entries": 12,
+    "group": "第四轮输入 · 第 1 批",
+    "note": "12 个 MAT 文件"
+  },
+  {
+    "name": "iq-r4-b1-03.zip",
+    "size": 190502262,
+    "sha256": "d640a375a38344d6e0d70370bd4997f3653ee135a214f21babbdfc606be40a82",
+    "entries": 2,
+    "group": "第四轮输入 · 第 1 批",
+    "note": "2 个 MAT 文件"
+  },
+  {
+    "name": "iq-r4-b1-04.zip",
+    "size": 190502266,
+    "sha256": "a48839b69446fcbde93abc81d8f501dc2c82a3a437a81c02e6550b4611b224c8",
+    "entries": 2,
+    "group": "第四轮输入 · 第 1 批",
+    "note": "2 个 MAT 文件"
+  },
+  {
+    "name": "iq-r4-b1-05.zip",
+    "size": 190502270,
+    "sha256": "5eda6399b1d1fdfb08e0f41ade884ee6c8b6b741a29a1e379a28dbc0a2194d19",
+    "entries": 2,
+    "group": "第四轮输入 · 第 1 批",
+    "note": "2 个 MAT 文件"
+  },
+  {
+    "name": "iq-r4-b1-06.zip",
+    "size": 190502266,
+    "sha256": "bb3f19145778a2fd5fff32507a89bed7ad501cd85c7b21a7397df730c950ceee",
+    "entries": 2,
+    "group": "第四轮输入 · 第 1 批",
+    "note": "2 个 MAT 文件"
+  },
+  {
+    "name": "iq-r4-b1-07.zip",
+    "size": 190502262,
+    "sha256": "118a0035aebcb2d4858ed8551fa9abca314ebfe9bad0d662c088e4b31006edfb",
+    "entries": 2,
+    "group": "第四轮输入 · 第 1 批",
+    "note": "2 个 MAT 文件"
+  },
+  {
+    "name": "iq-r4-b1-08.zip",
+    "size": 190502266,
+    "sha256": "142917128bf89279abed78aca0e5dfca72bd04862a1118e11342056a1d67d3da",
+    "entries": 2,
+    "group": "第四轮输入 · 第 1 批",
+    "note": "2 个 MAT 文件"
+  },
+  {
+    "name": "iq-r4-b2-01.zip",
+    "size": 204591524,
+    "sha256": "dfcc16a11c69ab90ecb4f1613b14686b6bbfb04a1236fe37b03eb80c15b36d67",
+    "entries": 16,
+    "group": "第四轮输入 · 第 2 批",
+    "note": "16 个 MAT 文件"
+  },
+  {
+    "name": "iq-r4-b2-02.zip",
+    "size": 196932644,
+    "sha256": "6e5fd265d6adcfbe0f94c0e007d25f8331177e043c153b090ae18707525408a1",
+    "entries": 12,
+    "group": "第四轮输入 · 第 2 批",
+    "note": "12 个 MAT 文件"
+  },
+  {
+    "name": "iq-r4-b2-03.zip",
+    "size": 190502262,
+    "sha256": "5bcc74e65eb539190f122e92720b5ee3fe41b0f6c45b827755f5aae46e5e42fd",
+    "entries": 2,
+    "group": "第四轮输入 · 第 2 批",
+    "note": "2 个 MAT 文件"
+  },
+  {
+    "name": "iq-r4-b2-04.zip",
+    "size": 190502266,
+    "sha256": "2e745cc742c76096535aeab2e5144d4f59ce4625576e7feaae3066ee38d4b521",
+    "entries": 2,
+    "group": "第四轮输入 · 第 2 批",
+    "note": "2 个 MAT 文件"
+  },
+  {
+    "name": "iq-r4-b2-05.zip",
+    "size": 190502270,
+    "sha256": "b53435bb703d94c0813ac1144ed8d5a12fae7fa667b5b6bd936f8de3f583bb1b",
+    "entries": 2,
+    "group": "第四轮输入 · 第 2 批",
+    "note": "2 个 MAT 文件"
+  },
+  {
+    "name": "iq-r4-b2-06.zip",
+    "size": 190502266,
+    "sha256": "34dec0cc1b31db04f469e648f13141c29ffe28bc021200e31a896df3c42acfdf",
+    "entries": 2,
+    "group": "第四轮输入 · 第 2 批",
+    "note": "2 个 MAT 文件"
+  },
+  {
+    "name": "iq-r4-b2-07.zip",
+    "size": 190502262,
+    "sha256": "cb9e2fffa8c2353c68052f229b22abdc299a1623dc8c7570a4282a4ecc26a96f",
+    "entries": 2,
+    "group": "第四轮输入 · 第 2 批",
+    "note": "2 个 MAT 文件"
+  },
+  {
+    "name": "iq-r4-b2-08.zip",
+    "size": 190502266,
+    "sha256": "0bfdd0f6280c9988e67819e883773bf10cfe7d71c499b711b26fb88f4d5412e4",
+    "entries": 2,
+    "group": "第四轮输入 · 第 2 批",
+    "note": "2 个 MAT 文件"
+  },
+  {
+    "name": "iq-r4-b3-01.zip",
+    "size": 204591524,
+    "sha256": "0958d8f7d58ce13a41971e15d047768c0acdffb388aca3cbd501beb6ccfde85a",
+    "entries": 16,
+    "group": "第四轮输入 · 第 3 批",
+    "note": "16 个 MAT 文件"
+  },
+  {
+    "name": "iq-r4-b3-02.zip",
+    "size": 196932644,
+    "sha256": "9c716bf055294abaf40bcaddc910834c1026d92e6a7c16acc5b8080b77ec6f9a",
+    "entries": 12,
+    "group": "第四轮输入 · 第 3 批",
+    "note": "12 个 MAT 文件"
+  },
+  {
+    "name": "iq-r4-b3-03.zip",
+    "size": 190502262,
+    "sha256": "28c88f76327388c951a5ef87ce0b65dc825052d1e047be2fa56305627bcefd83",
+    "entries": 2,
+    "group": "第四轮输入 · 第 3 批",
+    "note": "2 个 MAT 文件"
+  },
+  {
+    "name": "iq-r4-b3-04.zip",
+    "size": 190502266,
+    "sha256": "9ee4ba07cf3906feab4104c79007caf7512f504a2399723a5b7d998ce24b1af8",
+    "entries": 2,
+    "group": "第四轮输入 · 第 3 批",
+    "note": "2 个 MAT 文件"
+  },
+  {
+    "name": "iq-r4-b3-05.zip",
+    "size": 190502270,
+    "sha256": "b9083538a69f93459f9263c96869dd41e2e7662a96c9abb1c1dd6aa820dab0f9",
+    "entries": 2,
+    "group": "第四轮输入 · 第 3 批",
+    "note": "2 个 MAT 文件"
+  },
+  {
+    "name": "iq-r4-b3-06.zip",
+    "size": 190502266,
+    "sha256": "924b1cd79af4685ccceae138d7a285e466b6e015f6ba4cb03629bbabf71b5d26",
+    "entries": 2,
+    "group": "第四轮输入 · 第 3 批",
+    "note": "2 个 MAT 文件"
+  },
+  {
+    "name": "iq-r4-b3-07.zip",
+    "size": 190502262,
+    "sha256": "bec52a1f1a0b19d10f982e6c4cf8e7157a2e2e953943948e46a5c6e4aedd85e4",
+    "entries": 2,
+    "group": "第四轮输入 · 第 3 批",
+    "note": "2 个 MAT 文件"
+  },
+  {
+    "name": "iq-r4-b3-08.zip",
+    "size": 190502266,
+    "sha256": "d2ca49c7a1d7f448af2ead6ce763345b4b3b54c22c35fa1305365e488e698ab9",
+    "entries": 2,
+    "group": "第四轮输入 · 第 3 批",
+    "note": "2 个 MAT 文件"
+  },
+  {
+    "name": "iq-r4-kept-01.zip",
+    "size": 205014094,
+    "sha256": "145e114613fe0808510128f18b8a611df66164d63475ed98e9bba4907b8d2090",
+    "entries": 44,
+    "group": "第四轮输出",
+    "note": "44 个 MAT 文件"
+  },
+  {
+    "name": "iq-r4-kept-02.zip",
+    "size": 205014094,
+    "sha256": "2d5040cfc480247b394d3af02b963575d888edbac24e1ea83ceb68358e66406d",
+    "entries": 44,
+    "group": "第四轮输出",
+    "note": "44 个 MAT 文件"
+  },
+  {
+    "name": "iq-r4-kept-03.zip",
+    "size": 205014094,
+    "sha256": "46f9c927954a0fe2e9b3f449ce0c080b4c771588aa1ed3a3e2b8629db886a80c",
+    "entries": 44,
+    "group": "第四轮输出",
+    "note": "44 个 MAT 文件"
+  },
+  {
+    "name": "iq-r4-kept-04.zip",
+    "size": 205028552,
+    "sha256": "c73f88cf417aa79f9e288ddae5da36ddaced5ab5646dc7bb801d1ce1249aa630",
+    "entries": 85,
+    "group": "第四轮输出",
+    "note": "85 个 MAT 文件"
+  },
+  {
+    "name": "iq-r4-kept-05.zip",
+    "size": 205047728,
+    "sha256": "f571be68a78e1c4b8cafb4dd982d334135e2d1c0442aca55c02bdf2c11b157d3",
+    "entries": 137,
+    "group": "第四轮输出",
+    "note": "137 个 MAT 文件"
+  },
+  {
+    "name": "iq-r4-kept-06.zip",
+    "size": 155461196,
+    "sha256": "3ed18c1f2d0ff7541baf5f24a34b70ad10bbf04a64ed7817af79e3de1e778ea2",
+    "entries": 447,
+    "group": "第四轮输出",
+    "note": "447 个 MAT 文件"
+  },
+  {
+    "name": "dedup-b1.zip",
+    "size": 165246821,
+    "sha256": "75c3e1dd8f0bc0de9aa9785ca682f2a6ce9005249e8c9722b322ea63c8270255",
+    "entries": 3,
+    "group": "去重输入",
+    "note": "第 1 批 20,000 块与参考答案"
+  },
+  {
+    "name": "dedup-b2.zip",
+    "size": 165246646,
+    "sha256": "9e105a5cd9948ba15d66b115fa46052e8471067612e06f0f1e504d9ef0498969",
+    "entries": 3,
+    "group": "去重输入",
+    "note": "第 2 批 20,000 块与参考答案"
+  },
+  {
+    "name": "dedup-b3.zip",
+    "size": 165246435,
+    "sha256": "d45ab8909ddc9f22409c9212428a134808cbf78d0b3afb3477bb6531f5b0efbb",
+    "entries": 3,
+    "group": "去重输入",
+    "note": "第 3 批 20,000 块与参考答案"
+  }
+]

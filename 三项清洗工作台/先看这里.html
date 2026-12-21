@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三项清洗方案与仿真实验</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f8;color:#132e42;font:15px/1.65 "Microsoft YaHei UI","Microsoft YaHei",sans-serif}main{max-width:1230px;margin:0 auto;padding:34px 25px}
+header{display:flex;gap:25px;justify-content:space-between;align-items:center;margin-bottom:24px}h1,h2,p{margin:0}h1{font-size:clamp(24px,2.5vw,33px);letter-spacing:.03em;margin:2px 0 4px}header p{color:#4b6273}header small{font-weight:700;letter-spacing:.1em;color:#196964}
+header aside{color:#236961;border:1px solid #bcded8;border-radius:25px;padding:7px 16px;white-space:nowrap;background:#e5f4f0;font-size:14px}header aside:before{content:"";width:8px;height:8px;display:inline-block;background:#19856c;border-radius:50%;margin-right:9px}
+section{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}article{--c:#1c599b;--t:#edf4fc;background:white;border:1px solid #d9e1e8;border-top:4px solid var(--c);border-radius:12px;padding:20px 23px 18px;display:flex;flex-direction:column}
+article:nth-child(2){--c:#007066;--t:#e8f5f2}article:nth-child(3){--c:#655095;--t:#f4f0fc}
+.sub{display:flex;align-items:center;gap:10px;color:var(--c);font-size:14px;font-weight:600}.sub span{font:bold 14px Consolas,monospace;background:var(--t);padding:5px 9px;border-radius:6px}
+h2{font-size:23px;margin:8px 0}.stats{display:flex;gap:15px;align-items:center;flex-wrap:wrap; margin:2px 0 12px}.stats b{font:700 39px/1.25 Arial,sans-serif;color:var(--c);letter-spacing:-.04em}.stats small{font-size:22px;margin-left:2px}.stats div{font-size:13px;color:#3f5669}.stats span{color:#567080}
+article p{color:#3d5464;flex:1;margin-bottom:18px}a{color:#164e82;text-underline-offset:4px;text-decoration:none}a:hover,a:focus-visible{text-decoration:underline}a.action{background:var(--c);color:#fff;border-radius:7px;display:flex;justify-content:space-between;padding:10px 16px;align-items:center;font-weight:600}.action:hover{filter:brightness(1.14)}
+.links{display:grid;grid-template-columns:repeat(2,1fr);margin:13px 0;gap:3px 10px}.links a{font-size:14px;color:var(--c);background:var(--t);padding:5px 11px;border-radius:4px}
+.run{border-top:1px solid #e2e8ec;padding-top:12px;display:grid;grid-template-columns:52px 1fr;gap:5px;font-size:13px;min-height:86px;align-content:start}.run span{color:#617585}.run div{word-break:break-word}.re{color:var(--c);font-size:14px;margin-top:4px}
+footer{padding:19px 23px;background:white;border:1px solid #d9e1e8;border-radius:12px;margin-top:18px;font-size:14px;color:#415b6d}footer strong{color:#162f47}footer p+p{margin-top:6px}footer a{display:inline-block;margin:8px 22px 0 0;text-decoration:underline}
+@media(max-width:1000px){section{grid-template-columns:1fr}main{max-width:760px;padding:20px 16px}.run{min-height:auto}.re{margin-top:12px}header{display:block}aside{display:inline-block;margin-top:12px}}
+</style></head>
+<body><main><header><div><small>数据清洗与筛选　/　实验资料</small><h1>三项清洗方案与仿真实验</h1><p>双击本文件夹的 <b>启动清洗工作台.exe</b> 统一操作三项清洗。<a href="工作台使用说明.html">查看使用说明和示例</a>。完整复测需按需下载数据包。</p></div><aside>三项复测均与存档一致</aside></header>
+<section><article>
+<div class="sub"><span>01</span>方案三 V2.0</div><h2>IQ 数据清洗</h2>
+<div class="stats"><b>99.60<small>%</small></b><div>逐块判决准确率<br><span>第四轮 · 3,000 块</span></div></div>
+<p>按原块长识别纯噪声。保留 801 块，其中 793 块含信号。每块独立保存。</p>
+<a class="action" href="01_IQ数据清洗/方案三_神经网络自适应门限/第四轮IQ数据清洗仿真实验/第四轮清洗前后对照.html">波形与判决<span>↗</span></a>
+<div class="links"><a href="01_IQ数据清洗/方案说明.txt">方案说明</a><a href="01_IQ数据清洗/方案三_神经网络自适应门限/第四轮IQ数据清洗仿真实验/output/pdf/第四轮IQ数据清洗仿真报告.pdf">实验报告 PDF</a><a href="01_IQ数据清洗/方案三_神经网络自适应门限/第四轮IQ数据清洗仿真实验/输入数据/">原始 MAT</a><a href="https://github.com/hq-liu123/iq-cleaning-simulation/releases/tag/iq-studio-v1.0.0">下载保留块</a><a href="01_IQ数据清洗/方案三_神经网络自适应门限/第四轮IQ数据清洗仿真实验/统计/逐块核验.csv">逐块核验</a><a href="01_IQ数据清洗/方案三_神经网络自适应门限/第四轮IQ数据清洗仿真实验/代码/">仿真代码</a><a href="01_IQ数据清洗/方案三_神经网络自适应门限/第三轮改进验证/模型/">模型参数</a><a href="01_IQ数据清洗/方案三_神经网络自适应门限/第四轮IQ数据清洗仿真实验/日志/">运行日志</a></div>
+<a class="re" href="清洗工作台/运行结果/20261218_193459_414865/清洗报告.html">查看复测结果 →</a></article>
+<article>
+<div class="sub"><span>02</span>V4.2</div><h2>文本清洗</h2>
+<div class="stats"><b>97.50<small>%</small></b><div>整条准确率<br><span>最终测试 · 50,000 条</span></div></div>
+<p>从说明和标签中提取关键字段。48,752 条的字段和取值全部正确，字段 F1 为 99.73%。</p>
+<a class="action" href="02_文本清洗/实验材料/文本清洗/文本清洗V4/文本清洗实验报告.html">文本实验报告<span>↗</span></a>
+<div class="links"><a href="02_文本清洗/方案说明.txt">方案说明</a><a href="02_文本清洗/实验材料/文本清洗/文本清洗V4/验证/试用备注.txt">试用备注</a><a href="02_文本清洗/实验材料/文本清洗/文本清洗V4/最终验证/新测试/输入/">测试输入</a><a href="02_文本清洗/实验材料/文本清洗/文本清洗V4/最终验证/新测试/参考/">参考答案</a><a href="02_文本清洗/实验材料/文本清洗/文本清洗V4/最终验证/对照结果/V4/">逐条输出</a><a href="02_文本清洗/实验材料/文本清洗/文本清洗V4/最终验证/对照结果/逐条错误.csv">漏项明细</a><a href="02_文本清洗/实验材料/文本清洗/文本清洗V4/">提取代码</a><a href="02_文本清洗/实验材料/文本清洗/文本清洗V4/实验/">实验脚本</a></div>
+<a class="re" href="清洗工作台/运行结果/20261218_193546_797916/清洗报告.html">查看复测结果 →</a></article>
+<article>
+<div class="sub"><span>03</span>增强去重</div><h2>冗余数据清洗</h2>
+<div class="stats"><b>98.18<small>%</small></b><div>重复判决准确率<br><span>三批仿真 · 60,000 块</span></div></div>
+<p>24,000 个重复块中识别出 22,910 个。漏删 1,090 个，未误删。重复检出率为 95.46%。</p>
+<a class="action" href="03_冗余数据清洗/实验材料/冗余清洗实验报告.html">去重实验报告<span>↗</span></a>
+<div class="links"><a href="03_冗余数据清洗/方案说明.txt">方案说明</a><a href="03_冗余数据清洗/实验材料/结果/IQ分组.csv">去重分组</a><a href="https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/iq-studio-v1.0.0/dedup-b1.zip">第一批输入</a><a href="https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/iq-studio-v1.0.0/dedup-b2.zip">第二批输入</a><a href="https://github.com/hq-liu123/iq-cleaning-simulation/releases/download/iq-studio-v1.0.0/dedup-b3.zip">第三批输入</a><a href="03_冗余数据清洗/实验材料/结果/">判决结果</a><a href="03_冗余数据清洗/实验材料/结果/IQ错误.csv">错误明细</a><a href="03_冗余数据清洗/实验材料/代码/">去重代码</a></div>
+<a class="re" href="清洗工作台/运行结果/20261218_193607_106020/清洗报告.html">查看复测结果 →</a></article></section>
+<footer><p><strong>三项结果如何衔接</strong>　第四轮保留的 801 块经复查未发现重复。为了检验去重能力，另用合成样本和第四轮信号切片构造了 6 万块测试集。文本测试使用独立的模拟说明和标签表。三个百分比分别统计，不宜合并。</p>
+<p><strong>归档说明</strong>　统一工作台自带 Python 运行环境，重新生成 IQ 时还需要 Java。请保留三个模块的相对位置。包含冻结权重、报告、文本测试集及演示样本。IQ 和去重全量复测需要从本次发布页下载相应数据包。复测沿用既有样本或固定种子，结果只代表对应仿真条件。</p>
+<a href="01_IQ数据清洗/方案三_神经网络自适应门限/第四轮IQ数据清洗仿真实验/文本与冗余清洗/文本与去重对照.html">第四轮三项联动记录</a><a href="01_IQ数据清洗/方案三_神经网络自适应门限/第四轮IQ数据清洗仿真实验/文本与冗余清洗/output/pdf/第四轮文本与冗余数据清洗报告.pdf">第四轮补充报告 PDF</a><a href="01_IQ数据清洗/方案三_神经网络自适应门限/第三轮改进验证/新旧判决对照.html">IQ 新旧方案对照</a><a href="https://github.com/hq-liu123/iq-cleaning-simulation/releases/tag/iq-studio-v1.0.0">GitHub 下载页</a></footer></main></body></html>

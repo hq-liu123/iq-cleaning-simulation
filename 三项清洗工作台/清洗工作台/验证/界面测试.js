@@ -1,0 +1,55 @@
+const {chromium}=require('playwright'),fs=require('fs'),assert=require('node:assert/strict');
+(async()=>{
+const b=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
+try{
+const pg=await b.newPage({viewport:{width:1380,height:960},deviceScaleFactor:.78});
+pg.setDefaultTimeout(18000);
+const errors=[];
+pg.on('pageerror',e=>{errors.push(String(e));console.error('pageerror',e.message.slice(0,140))});
+pg.on('console',m=>{if(m.type()==='error')console.error(m.text().slice(0,200))});
+const server=JSON.parse(fs.readFileSync('验证/连接.json','utf8'));
+const go=async act=>pg.locator('[data-act="'+act+'"]').first().click();
+const shot=async name=>pg.screenshot({path:'验证/'+name+'.png'});
+const checked=async sel=>pg.locator(sel).isChecked();
+await pg.goto('http://127.0.0.1:'+server.port);
+await pg.waitForSelector('[data-act=demo]');
+await shot('工作台');
+await go('profile');
+const dl=pg.waitForEvent('download');await go('download');const f=await dl;
+await go('profile');await pg.locator('#configFile').setInputFiles({name:'清洗参数.json',mimeType:'application/json',buffer:fs.readFileSync(await f.path())});
+await pg.waitForFunction(()=>!document.querySelector('#modal').open);
+await go('demo');await go('sample:all');await go('inspect');
+await pg.waitForSelector('#modal[open]');assert((await pg.innerText('#inside')).includes('可用逐块标签'));assert((await pg.innerText('#inside')).includes('首条字段'));await shot('输入检查');await go('close');await go('start');
+await pg.waitForSelector('#records tbody tr',{timeout:45000});await shot('结果');
+await pg.selectOption('#plotSelect','1');
+await go('trial');await pg.waitForSelector('#trialValue');
+await pg.fill('#trialValue','1000000');assert.equal(await pg.locator('#trialBody tbody tr:first-child b').innerText(),'0');
+await pg.fill('#trialValue','-1000000');assert.equal(await pg.locator('#trialBody tbody tr:first-child b').innerText(),'50');
+await go('trialReset');assert.equal(await pg.locator('#trialBody tbody tr:first-child b').innerText(),'14');
+await pg.fill('#trialValue','2.5');await shot('门限试算');await go('trialUse');
+assert.equal(await pg.locator('[data-key=bias]').inputValue(),'2.5');await go('result');
+await pg.waitForSelector('#records tbody tr');
+await pg.selectOption('#plotSelect','1');
+await pg.locator('#bad').check();await pg.waitForFunction(()=>document.querySelectorAll('#records tbody tr').length===2);
+await pg.locator('#records tbody tr').first().click();assert((await pg.innerText('#inside')).includes('门限'));await go('close');
+await go('kind:text');await pg.waitForSelector('#records tbody tr');await shot('文本');
+await go('kind:dup');await pg.waitForSelector('#records tbody tr');
+await go('setup');await go('demo');await go('sample:dup');await go('start');
+await pg.waitForSelector('#records tbody tr');await shot('去重');
+await go('history');await pg.locator('[data-act^="reuse:"]').first().click();await pg.selectOption('[data-key=method]','exact');await go('start');
+await pg.waitForSelector('#records tbody tr');assert((await pg.locator('.metric b').nth(1).innerText())==='3');
+await pg.locator('[data-act^="compare:"]').first().click();
+await pg.locator('#oldJob').waitFor();await pg.locator('[data-act^="compareto:"]').first().click();
+await pg.getByText('参数差异',{exact:true}).waitFor();
+assert((await pg.innerText('#inside')).includes('内容摘要和顺序一致'));await shot('任务对比');await go('close');
+await go('setup');await go('demo');await go('sample:text');
+await go('chip:fields:IQ文件');await go('start');await pg.waitForSelector('#records tbody tr');
+await pg.locator('#records tbody tr').first().click();await go('close');
+await go('bench');await shot('仿真复测');await go('benchset:text');await go('benchset:iq');await go('start');
+await pg.locator('button[data-act^="cancel:"]').click();await pg.locator('button[data-act^="confirmcancel:"]').click();
+await pg.getByText('任务已取消',{exact:true}).waitFor();
+await pg.waitForTimeout(500);await go('history');await shot('历史');await go('setup');
+await pg.setViewportSize({width:1080,height:760});await shot('小屏');assert.equal(await pg.evaluate(()=>document.body.scrollWidth<=innerWidth),true);
+assert.deepEqual(errors,[]);console.log('UI PASS');
+}finally{await b.close()}
+})().catch(e=>{console.error(String(e).slice(0,800));process.exitCode=1})
